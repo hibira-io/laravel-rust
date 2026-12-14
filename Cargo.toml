@@ -1,0 +1,35 @@
+[package]
+name = "hibira-laravel-rust"
+version = "0.1.0-preview.1"
+edition = "2024"
+rust-version = "1.99"
+description = "Hibira for Laravel Rust (Preview): chat stored in your own database, with Hibira carrying only realtime hints"
+license = "MIT"
+repository = "https://github.com/hibira-io/laravel-rust"
+homepage = "https://hibira.io"
+readme = "README.md"
+keywords = ["laravel", "hibira", "chat", "websocket", "realtime"]
+categories = ["web-programming", "web-programming::websocket"]
+include = ["src/**", "database/migrations/**", "build.rs", "Cargo.toml", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[lib]
+name = "hibira_laravel"
+
+[features]
+## Enable your app's database (your app's own laravel-rust features do the same).
+sqlite = ["laravel-rust/database-sqlite"]
+postgres = ["laravel-rust/database-postgres"]
+mysql = ["laravel-rust/database-mysql"]
+
+[dependencies]
+laravel-rust = { version = "=0.3.0", default-features = false, features = ["database"] }
+hibira = { git = "https://github.com/hibira-io/rust", rev = "e2c756d76426343e0dad5a871755f341f6ee4e80", default-features = false, features = ["localchat"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+jiff = "1"
+tracing = "0.1"
+tokio = { version = "1", features = ["time"] }
+
+[dev-dependencies]
+laravel-rust = { version = "=0.3.0", features = ["reverb", "database-sqlite", "database-postgres", "database-mysql"] }
+tokio = { version = "1", features = ["full"] }
