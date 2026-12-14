@@ -97,7 +97,7 @@ Commands: `hibira-chat:outbox` (pending / dead / published counts),
 | Rust | 1.99 |
 | Databases | SQLite 3, PostgreSQL 16, MySQL 8.4 / MariaDB 10.11 |
 | Chat spec | 1.1, conformance 17/17 |
-| Engine | `hibira` crate `localchat` (shared with the Axum / Actix integration) |
+| Engine | `hibira` 0.3 crate `localchat` (shared with the Axum / Actix integration) |
 
 ## 中文摘要
 

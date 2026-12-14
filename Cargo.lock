@@ -1113,8 +1113,9 @@ checksum = "7f24254aa9a54b5c858eaee2f5bccdb46aaf0e486a595ed5fd8f86ba55232a70"
 
 [[package]]
 name = "hibira"
-version = "0.2.0"
-source = "git+https://github.com/hibira-io/rust?rev=e2c756d76426343e0dad5a871755f341f6ee4e80#e2c756d76426343e0dad5a871755f341f6ee4e80"
+version = "0.3.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "db1e11ea0c7c9733b6fe9b34dc41d545a6d36c65f0f70c4239c6907fcea4e9ef"
 dependencies = [
  "base64 0.22.1",
  "cookie",
