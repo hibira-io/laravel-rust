@@ -26,7 +26,7 @@
 
 ```toml
 [dependencies]
-hibira-laravel-rust = { git = "https://github.com/hibira-io/laravel-rust" }
+hibira-laravel-rust = { version = "=0.1.0-preview.1", features = ["postgres"] } # or sqlite, mysql
 laravel-rust = { version = "=0.3.0", features = ["reverb", "database-postgres"] }
 ```
 
